@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamspray"
+version = "0.1.0"
+description = "Particle-spray stellar streams (Chen+2025 and Fardal+2015 release laws) with AGAMA"
+requires-python = ">=3.9"
+dependencies = ["numpy"]   # plus agama (install separately)
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[tool.setuptools]
+packages = ["streamspray"]
